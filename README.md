@@ -40,8 +40,8 @@ Base de données initialisée.
 
 --- Données du Patrimoine ---
 {
-  "montantTotal": 381352.92,
-  "montantYomoni": 81352.92,
+  "montantTotal": 341152.12,
+  "montantYomoni": 41152.12,
   ...
 }
 
